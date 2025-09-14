@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roll D8s — Tirador de D8</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container" aria-labelledby="title">
+    <h1 id="title">Tirador de D8s</h1>
+
+    <form id="controls" aria-label="Controles para tirar dados">
+      <label for="count">Número de d8s:</label>
+      <input id="count" type="number" min="1" max="20" value="2" />
+      <button id="rollBtn" type="button">Tirar</button>
+      <button id="clearBtn" type="button" class="muted">Limpiar</button>
+    </form>
+
+    <section id="results" aria-live="polite">
+      <h2>Resultados</h2>
+      <div id="diceList" class="dice-list" role="list" aria-label="Resultados individuales"></div>
+      <div id="summary" class="summary">Suma: <span id="total">0</span></div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
